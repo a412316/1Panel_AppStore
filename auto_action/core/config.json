@@ -38,7 +38,7 @@
     "sub-store": {
         "type": "docker",
         "image": "xream/sub-store",
-        "version": "2.44.31",
+        "version": "2.44.33",
         "prefix": false
     },
     "sun-panel": {
