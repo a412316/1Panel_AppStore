@@ -32,13 +32,13 @@
     "piclist": {
         "type": "docker",
         "image": "kuingsmile/piclist",
-        "version": "3.0.2",
+        "version": "3.2.0",
         "prefix": true
     },
     "sub-store": {
         "type": "docker",
         "image": "xream/sub-store",
-        "version": "2.44.43",
+        "version": "2.44.49",
         "prefix": false
     },
     "sun-panel": {
@@ -57,7 +57,7 @@
     "cli-proxy-api": {
         "type": "docker",
         "image": "eceasy/cli-proxy-api",
-        "version": "8.1.18",
+        "version": "8.1.19",
         "prefix": true
     },
     "bark-server": {
