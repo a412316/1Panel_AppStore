@@ -57,7 +57,7 @@
     "cli-proxy-api": {
         "type": "docker",
         "image": "eceasy/cli-proxy-api",
-        "version": "8.1.23",
+        "version": "8.1.24",
         "prefix": true
     },
     "bark-server": {
