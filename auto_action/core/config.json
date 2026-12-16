@@ -50,14 +50,14 @@
     "silo": {
         "type": "docker",
         "image": "pgsty/silo",
-        "version": "RELEASE.2026-12-07T07-00-00Z-distroless",
+        "version": "RELEASE.2026-12-16T00-00-00Z-distroless",
         "prefix": false,
         "tag_scheme": "minio_release"
     },
     "cli-proxy-api": {
         "type": "docker",
         "image": "eceasy/cli-proxy-api",
-        "version": "8.1.27",
+        "version": "8.1.29",
         "prefix": true
     },
     "bark-server": {
