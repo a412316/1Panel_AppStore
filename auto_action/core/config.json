@@ -57,13 +57,13 @@
     "cli-proxy-api": {
         "type": "docker",
         "image": "eceasy/cli-proxy-api",
-        "version": "8.1.29",
+        "version": "8.1.31",
         "prefix": true
     },
     "bark-server": {
         "type": "docker",
         "image": "finab/bark-server",
-        "version": "2.4.0",
+        "version": "2.4.1",
         "prefix": true
     }
 }
