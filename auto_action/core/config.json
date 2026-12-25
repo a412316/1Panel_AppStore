@@ -38,7 +38,7 @@
     "sub-store": {
         "type": "docker",
         "image": "xream/sub-store",
-        "version": "2.45.0",
+        "version": "2.46.1",
         "prefix": false
     },
     "sun-panel": {
@@ -57,7 +57,7 @@
     "cli-proxy-api": {
         "type": "docker",
         "image": "eceasy/cli-proxy-api",
-        "version": "8.1.37",
+        "version": "8.1.38",
         "prefix": true
     },
     "bark-server": {
