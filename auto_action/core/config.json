@@ -50,7 +50,7 @@
     "silo": {
         "type": "docker",
         "image": "pgsty/silo",
-        "version": "RELEASE.2026-12-16T00-00-00Z-distroless",
+        "version": "RELEASE.2026-12-26T00-00-00Z-distroless",
         "prefix": false,
         "tag_scheme": "minio_release"
     },
