@@ -44,7 +44,7 @@
     "sun-panel": {
         "type": "docker",
         "image": "hslr/sun-panel",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "prefix": false
     },
     "silo": {
@@ -57,7 +57,7 @@
     "cli-proxy-api": {
         "type": "docker",
         "image": "eceasy/cli-proxy-api",
-        "version": "8.1.39",
+        "version": "8.1.40",
         "prefix": true
     },
     "bark-server": {
