@@ -26,7 +26,7 @@
     "music-tag-web": {
         "type": "docker",
         "image": "xhongc/music_tag_web",
-        "version": "2.8.4",
+        "version": "2.8.6",
         "prefix": false
     },
     "piclist": {
@@ -50,14 +50,14 @@
     "silo": {
         "type": "docker",
         "image": "pgsty/silo",
-        "version": "RELEASE.2026-12-26T00-00-00Z-distroless",
+        "version": "RELEASE.2027-01-01T00-00-00Z-distroless",
         "prefix": false,
         "tag_scheme": "minio_release"
     },
     "cli-proxy-api": {
         "type": "docker",
         "image": "eceasy/cli-proxy-api",
-        "version": "8.2.0",
+        "version": "8.2.1",
         "prefix": true
     },
     "bark-server": {
